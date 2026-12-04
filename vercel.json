@@ -1,14 +1,1324 @@
 {
   "redirects": [
     {
-      "source": "/home.html",
-      "destination": "/",
-      "permanent": true
+      "source": "/",
+      "destination": "https://xinchaogolf.com/",
+      "statusCode": 301
+    },
+    {
+      "source": "/home\\.html",
+      "destination": "https://xinchaogolf.com/",
+      "statusCode": 301
     },
     {
       "source": "/home",
-      "destination": "/",
-      "permanent": true
+      "destination": "https://xinchaogolf.com/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index\\.html",
+      "destination": "https://xinchaogolf.com/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index",
+      "destination": "https://xinchaogolf.com/",
+      "statusCode": 301
+    },
+    {
+      "source": "/about\\.html",
+      "destination": "https://xinchaogolf.com/about.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/about",
+      "destination": "https://xinchaogolf.com/about.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/source-policy\\.html",
+      "destination": "https://xinchaogolf.com/source-policy.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/source-policy",
+      "destination": "https://xinchaogolf.com/source-policy.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/car-rental\\.html",
+      "destination": "https://xinchaogolf.com/rent",
+      "statusCode": 301
+    },
+    {
+      "source": "/car-rental",
+      "destination": "https://xinchaogolf.com/rent",
+      "statusCode": 301
+    },
+    {
+      "source": "/car\\.html",
+      "destination": "https://xinchaogolf.com/rent",
+      "statusCode": 301
+    },
+    {
+      "source": "/car",
+      "destination": "https://xinchaogolf.com/rent",
+      "statusCode": 301
+    },
+    {
+      "source": "/travel\\.html",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/travel",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog\\.html",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf\\.html",
+      "destination": "https://xinchaogolf.com/golf",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf",
+      "destination": "https://xinchaogolf.com/golf",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/apartment\\.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/apartment",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/sitemap\\.xml",
+      "destination": "https://hochiminhpoolvilla.com/sitemap.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/llms\\.txt",
+      "destination": "https://hochiminhpoolvilla.com/llms.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/apartment-detail_1\\.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/vinhomes-central-park.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/apartment-detail_1",
+      "destination": "https://hochiminhpoolvilla.com/apartment/vinhomes-central-park.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/apartment-detail_2\\.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/lumiere-riverside.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/apartment-detail_2",
+      "destination": "https://hochiminhpoolvilla.com/apartment/lumiere-riverside.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/apartment-detail_3\\.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/metropole-thu-thiem.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/apartment-detail_3",
+      "destination": "https://hochiminhpoolvilla.com/apartment/metropole-thu-thiem.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/apartment-detail_4\\.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/sunrise-city.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/apartment-detail_4",
+      "destination": "https://hochiminhpoolvilla.com/apartment/sunrise-city.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_hcm_1\\.html",
+      "destination": "https://xinchaogolf.com/golf/thu-duc-country-club.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_hcm_1",
+      "destination": "https://xinchaogolf.com/golf/thu-duc-country-club.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_hcm_2\\.html",
+      "destination": "https://xinchaogolf.com/golf/tan-son-nhat-golf-course.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_hcm_2",
+      "destination": "https://xinchaogolf.com/golf/tan-son-nhat-golf-course.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_hcm_3\\.html",
+      "destination": "https://xinchaogolf.com/golf/twin-doves-golf-club.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_hcm_3",
+      "destination": "https://xinchaogolf.com/golf/twin-doves-golf-club.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_hcm_4\\.html",
+      "destination": "https://xinchaogolf.com/golf/leman-golf-club.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_hcm_4",
+      "destination": "https://xinchaogolf.com/golf/leman-golf-club.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_hcm_5\\.html",
+      "destination": "https://xinchaogolf.com/golf/vung-tau-paradise-golf.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_hcm_5",
+      "destination": "https://xinchaogolf.com/golf/vung-tau-paradise-golf.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_hcm_6\\.html",
+      "destination": "https://xinchaogolf.com/golf/the-bluffs-grand-ho-tram.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_hcm_6",
+      "destination": "https://xinchaogolf.com/golf/the-bluffs-grand-ho-tram.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_dongnai_1\\.html",
+      "destination": "https://xinchaogolf.com/golf/taekwang-jeongsan-country-club.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_dongnai_1",
+      "destination": "https://xinchaogolf.com/golf/taekwang-jeongsan-country-club.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_dongnai_2\\.html",
+      "destination": "https://xinchaogolf.com/golf/long-thanh-golf-club.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_dongnai_2",
+      "destination": "https://xinchaogolf.com/golf/long-thanh-golf-club.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_dongnai_3\\.html",
+      "destination": "https://xinchaogolf.com/golf/song-be-golf-resort.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_dongnai_3",
+      "destination": "https://xinchaogolf.com/golf/song-be-golf-resort.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_dongnai_4\\.html",
+      "destination": "https://xinchaogolf.com/golf/dong-nai-golf-resort.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_dongnai_4",
+      "destination": "https://xinchaogolf.com/golf/dong-nai-golf-resort.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_dongnai_5\\.html",
+      "destination": "https://xinchaogolf.com/golf/harmony-golf-park.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-detail_dongnai_5",
+      "destination": "https://xinchaogolf.com/golf/harmony-golf-park.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_1\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-9a.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_1",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-9a.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_2\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-109.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_2",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-109.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_3\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-1f.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_3",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-1f.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_4\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-b7.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_4",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-b7.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_5\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-cadina.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_5",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-cadina.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_6\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-cadina-1.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_6",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-cadina-1.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_7\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-cadina-2.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_7",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-cadina-2.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_8\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-cadina-3.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_8",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-cadina-3.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_9\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-cadina-9.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_9",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-cadina-9.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_10\\.html",
+      "destination": "https://hochiminhpoolvilla.com/collection/hochiminh-thaodien-pool-villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_10",
+      "destination": "https://hochiminhpoolvilla.com/collection/hochiminh-thaodien-pool-villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_11\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-yolo-c.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_11",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-yolo-c.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_12\\.html",
+      "destination": "https://hochiminhpoolvilla.com/collection/hochiminh-thaodien-pool-villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_12",
+      "destination": "https://hochiminhpoolvilla.com/collection/hochiminh-thaodien-pool-villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_13\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_13",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_14\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-grass-5br.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_14",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-grass-5br.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_15\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-mango-4br.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-detail_hcm_15",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-mango-4br.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-199-nguyen-thi-dinh\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-detail-199.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-199-nguyen-thi-dinh",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-detail-199.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-299-an-phu\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-detail-299.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-299-an-phu",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-detail-299.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-ben-thanh-pool-villa-6\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-ben-thanh.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-ben-thanh-pool-villa-6",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-ben-thanh.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-d2-center-pool-villa\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-detail-d2-center.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-d2-center-pool-villa",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-detail-d2-center.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-garden-oasis-pool-villa\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-garden-oasis.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-garden-oasis-pool-villa",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-garden-oasis.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-luna-casa-villa\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-luna-casa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-luna-casa-villa",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-luna-casa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-luxe-verde-villa\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-luxe-verde.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-luxe-verde-villa",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-luxe-verde.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-mia-riverside-villa\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-mia-riverside.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-mia-riverside-villa",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-mia-riverside.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-sanorita-pool-villa\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-sanorita.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-sanorita-pool-villa",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-sanorita.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-sunrise-villa-q7\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-sunrise-q7.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-sunrise-villa-q7",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-sunrise-q7.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-thao-dien-villa\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/thao-dien-villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-thao-dien-villa",
+      "destination": "https://hochiminhpoolvilla.com/villa/thao-dien-villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-villa-diamond\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-diamond.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-villa-diamond",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-diamond.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-villa-harmony\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-harmony.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-villa-harmony",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-harmony.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-villa-paradise\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-paradise.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-villa-paradise",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-paradise.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-villa-ruby-09\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-ruby-09.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-villa-ruby-09",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-ruby-09.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-villa-san-vuon\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-detail-sanvuon-q2.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-villa-san-vuon",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-detail-sanvuon-q2.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-villa-trung-tam\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/central-villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-villa-trung-tam",
+      "destination": "https://hochiminhpoolvilla.com/villa/central-villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-yolo-27room\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-yolo-27br.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-yolo-27room",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-yolo-27br.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-yolo-y1-10room\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-yolo-10br.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-yolo-y1-10room",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-yolo-10br.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-yolo-y2-7room\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-yolo-7br.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-yolo-y2-7room",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-yolo-7br.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-yolo-y4-6room\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-yolo-6br.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-yolo-y4-6room",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-yolo-6br.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-yolo-y6-5room\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-yolo-5br-2.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-yolo-y6-5room",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-yolo-5br-2.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-yolo-y7-6room\\.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-yolo-6br-2.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-yolo-y7-6room",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-yolo-6br-2.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-biet-thu-cao-cap-phu-my-hung\\.html",
+      "destination": "https://hochiminhpoolvilla.com/collection/hochiminh-district7-pool-villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-biet-thu-cao-cap-phu-my-hung",
+      "destination": "https://hochiminhpoolvilla.com/collection/hochiminh-district7-pool-villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-lumiere-thao-dien\\.html",
+      "destination": "https://hochiminhpoolvilla.com/collection/hochiminh-thaodien-pool-villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-lumiere-thao-dien",
+      "destination": "https://hochiminhpoolvilla.com/collection/hochiminh-thaodien-pool-villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-4-room-pool-villa-guide.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-4-room-pool-villa-guide",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-8-room-pool-villa-guide.html",
+      "destination": "https://hochiminhpoolvilla.com/collection/hochiminh-group-15-pool-villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-8-room-pool-villa-guide",
+      "destination": "https://hochiminhpoolvilla.com/collection/hochiminh-group-15-pool-villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-airport-arrival-sim-card-cash-transport-check.html",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-airport-arrival-sim-card-cash-transport-check",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-airport-district-one-transfer.html",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-airport-district-one-transfer",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-airport-fasttrack-arrival-departure-guide.html",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-airport-fasttrack-arrival-departure-guide",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-airport-late-night-hotel-transfer-check.html",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-airport-late-night-hotel-transfer-check",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-airport-meeting-point-change.html",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-airport-meeting-point-change",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-airport-pickup-car-guide.html",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-airport-pickup-car-guide",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-airport-sim-exchange-pickup-order.html",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-airport-sim-exchange-pickup-order",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-airport-split-arrival-pickup.html",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-airport-split-arrival-pickup",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-apartment-same-floor-booking.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-apartment-same-floor-booking",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-apartment-vs-pool-villa-group-size.html",
+      "destination": "https://hochiminhpoolvilla.com/collection/hochiminh-group-10-pool-villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-apartment-vs-pool-villa-group-size",
+      "destination": "https://hochiminhpoolvilla.com/collection/hochiminh-group-10-pool-villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-apartment-washer-dryer.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-apartment-washer-dryer",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-bach-dang-wharf-waterbus-half-day.html",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-bach-dang-wharf-waterbus-half-day",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-business-stay-districts.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-business-stay-districts",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-business-trip-apartment-short-stay-check.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-business-trip-apartment-short-stay-check",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-car-hire-child-seat.html",
+      "destination": "https://xinchaogolf.com/rent",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-car-hire-child-seat",
+      "destination": "https://xinchaogolf.com/rent",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-city-bus-airport-route-check.html",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-city-bus-airport-route-check",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-daily-private-car-charter-quote-checklist.html",
+      "destination": "https://xinchaogolf.com/rent",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-daily-private-car-charter-quote-checklist",
+      "destination": "https://xinchaogolf.com/rent",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-double-decker-bus-route-red-blue-guide.html",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-double-decker-bus-route-red-blue-guide",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-early-arrival-luggage-plan.html",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-early-arrival-luggage-plan",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-early-checkin-luggage-storage-plan.html",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-early-checkin-luggage-storage-plan",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-family-apartment-vs-hotel.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-family-apartment-vs-hotel",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-golf-booking-guide.html",
+      "destination": "https://xinchaogolf.com/golf-booking",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-golf-booking-guide",
+      "destination": "https://xinchaogolf.com/golf-booking",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-golf-group-car-rental-guide.html",
+      "destination": "https://xinchaogolf.com/rent",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-golf-group-car-rental-guide",
+      "destination": "https://xinchaogolf.com/rent",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-golf-shower-before-dinner.html",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-golf-shower-before-dinner",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-golf-sightseeing-dinner-plan.html",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-golf-sightseeing-dinner-plan",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-golf-trip-itinerary.html",
+      "destination": "https://xinchaogolf.com/golf-itinerary",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-golf-trip-itinerary",
+      "destination": "https://xinchaogolf.com/golf-itinerary",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-grab-vs-private-car-choice.html",
+      "destination": "https://xinchaogolf.com/rent",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-grab-vs-private-car-choice",
+      "destination": "https://xinchaogolf.com/rent",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-group-villa-booking-checklist.html",
+      "destination": "https://hochiminhpoolvilla.com/collection/hochiminh-group-10-pool-villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-group-villa-booking-checklist",
+      "destination": "https://hochiminhpoolvilla.com/collection/hochiminh-group-10-pool-villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-hotel-address-share-sheet.html",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-hotel-address-share-sheet",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-hotel-checkout-airport-transfer-plan.html",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-hotel-checkout-airport-transfer-plan",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-independence-palace-war-remnants-half-day.html",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-independence-palace-war-remnants-half-day",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-last-day-luggage-airport-plan.html",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-last-day-luggage-airport-plan",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-lexington-apartment-guide.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-lexington-apartment-guide",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-long-stay-apartment-guide.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-long-stay-apartment-guide",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-luggage-between-stays.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-luggage-between-stays",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-metro-thao-dien-ticket-payment-guide.html",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-metro-thao-dien-ticket-payment-guide",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-multiple-hotel-pickups.html",
+      "destination": "https://xinchaogolf.com/rent",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-multiple-hotel-pickups",
+      "destination": "https://xinchaogolf.com/rent",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-pool-villa-door-lock.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-pool-villa-door-lock",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-pool-villa-selection-guide.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-pool-villa-selection-guide",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-rainy-day-indoor-backup-plan.html",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-rainy-day-indoor-backup-plan",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-short-stay-apartment-visitors.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-short-stay-apartment-visitors",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-suoi-tien-metro-gate2-guide.html",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-suoi-tien-metro-gate2-guide",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-tan-son-nhat-golf-airport-route.html",
+      "destination": "https://xinchaogolf.com/golf/tan-son-nhat-golf-course.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-tan-son-nhat-golf-airport-route",
+      "destination": "https://xinchaogolf.com/golf/tan-son-nhat-golf-course.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-tan-son-nhat-t3-domestic-terminal-transport-check.html",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-tan-son-nhat-t3-domestic-terminal-transport-check",
+      "destination": "https://xinchaogolf.com/airport",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-the-sun-avenue-q2-apartment-guide.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-the-sun-avenue-q2-apartment-guide",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-travel-booking-order.html",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-travel-booking-order",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-trip-change-reconfirm.html",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-trip-change-reconfirm",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-trip-with-parents-stay-car-check.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-trip-with-parents-stay-car-check",
+      "destination": "https://hochiminhpoolvilla.com/apartment/apartment.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-y4-6-room-pool-villa.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-yolo-6br.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ho-chi-minh-y4-6-room-pool-villa",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-yolo-6br.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lumiere-riverside-one-two-room-stay-check.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/lumiere-riverside.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lumiere-riverside-one-two-room-stay-check",
+      "destination": "https://hochiminhpoolvilla.com/apartment/lumiere-riverside.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lumiere-riverside-tan-son-nhat-golf-car-combined-inquiry.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/lumiere-riverside.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lumiere-riverside-tan-son-nhat-golf-car-combined-inquiry",
+      "destination": "https://hochiminhpoolvilla.com/apartment/lumiere-riverside.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lumiere-riverside-three-room-family-bed-layout-check.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/lumiere-riverside.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lumiere-riverside-three-room-family-bed-layout-check",
+      "destination": "https://hochiminhpoolvilla.com/apartment/lumiere-riverside.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/metropole-thu-thiem-galleria-crest-opera-building-check.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/metropole-thu-thiem.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/metropole-thu-thiem-galleria-crest-opera-building-check",
+      "destination": "https://hochiminhpoolvilla.com/apartment/metropole-thu-thiem.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/metropole-thu-thiem-metro-line-1-ba-son-last-mile.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/metropole-thu-thiem.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/metropole-thu-thiem-metro-line-1-ba-son-last-mile",
+      "destination": "https://hochiminhpoolvilla.com/apartment/metropole-thu-thiem.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/metropole-thu-thiem-short-stay-facility-check.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/metropole-thu-thiem.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/metropole-thu-thiem-short-stay-facility-check",
+      "destination": "https://hochiminhpoolvilla.com/apartment/metropole-thu-thiem.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/saigon-zoo-family-online-ticket-qr-entry-guide.html",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/saigon-zoo-family-online-ticket-qr-entry-guide",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/sanorita-pool-villa-9-bedroom-group-room-plan.html",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-sanorita.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/sanorita-pool-villa-9-bedroom-group-room-plan",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa-sanorita.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/sunrise-city-district-7-three-room-multigeneration-stay-check.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/sunrise-city.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/sunrise-city-district-7-three-room-multigeneration-stay-check",
+      "destination": "https://hochiminhpoolvilla.com/apartment/sunrise-city.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/sunrise-city-district-7-two-room-guest-facility-check.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/sunrise-city.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/sunrise-city-district-7-two-room-guest-facility-check",
+      "destination": "https://hochiminhpoolvilla.com/apartment/sunrise-city.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vinhomes-central-park-4-bedroom-family-stay-check.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/vinhomes-central-park.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vinhomes-central-park-4-bedroom-family-stay-check",
+      "destination": "https://hochiminhpoolvilla.com/apartment/vinhomes-central-park.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vinhomes-central-park-one-two-room-couple-family-check.html",
+      "destination": "https://hochiminhpoolvilla.com/apartment/vinhomes-central-park.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vinhomes-central-park-one-two-room-couple-family-check",
+      "destination": "https://hochiminhpoolvilla.com/apartment/vinhomes-central-park.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-:rest*",
+      "destination": "https://hochiminhpoolvilla.com/villa/villa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/:rest*",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/((?!go/|google[0-9a-f]+\\.html|d5b83e4cf4084a38b2b71a6f9a62c7de\\.txt|robots\\.txt|css/|js/|picter/).*)",
+      "destination": "https://xinchaogolf.com/",
+      "statusCode": 301
     }
   ]
 }
