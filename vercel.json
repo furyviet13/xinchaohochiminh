@@ -116,11 +116,6 @@
       "statusCode": 301
     },
     {
-      "source": "/sitemap\\.xml",
-      "destination": "https://hochiminhpoolvilla.com/sitemap.xml",
-      "statusCode": 301
-    },
-    {
       "source": "/llms\\.txt",
       "destination": "https://hochiminhpoolvilla.com/llms.txt",
       "statusCode": 301
@@ -1316,7 +1311,22 @@
       "statusCode": 301
     },
     {
-      "source": "/((?!go/|google[0-9a-f]+\\.html|d5b83e4cf4084a38b2b71a6f9a62c7de\\.txt|robots\\.txt|css/|js/|picter/).*)",
+      "source": "/호치민가볼만한곳\\.html",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/호치민가볼만한곳",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/%ED%98%B8%EC%B9%98%EB%AF%BC%EA%B0%80%EB%B3%BC%EB%A7%8C%ED%95%9C%EA%B3%B3\\.html",
+      "destination": "https://xinchaogolf.com/guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/((?!go/|google[0-9a-f]+\\.html|d5b83e4cf4084a38b2b71a6f9a62c7de\\.txt|robots\\.txt|sitemap\\.xml|naver[0-9a-f]+\\.html|css/|js/|picter/).*)",
       "destination": "https://xinchaogolf.com/",
       "statusCode": 301
     }
